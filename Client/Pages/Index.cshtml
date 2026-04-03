@@ -1,0 +1,20 @@
+﻿@page
+@model IndexModel
+@{
+  ViewData["Title"] = "Home page";
+}
+
+<div class="text-center">
+  <h1 class="display-4">Welcome</h1>
+  @* <p>Learn about <a href="https://learn.microsoft.com/aspnet/core">building Web apps with ASP.NET Core</a>.</p> *@
+
+  <!-- Кнопка для вызова API -->
+  <button id="getWeatherBtn" class="btn btn-primary">Get Weather</button>
+
+  <!-- Текстовое поле для вывода ответа -->
+  <textarea id="responseText" class="form-control mt-3" rows="10" readonly></textarea>
+
+
+
+
+</div>
